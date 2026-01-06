@@ -1,0 +1,5 @@
+{
+  "name": "Deep Chess Bot",
+  "description": "A feature-rich chess application with multiple bot levels from 200 to 2400 ELO, featuring a reactive bot named 'Deep' that chats during gameplay.",
+  "requestFramePermissions": []
+}
